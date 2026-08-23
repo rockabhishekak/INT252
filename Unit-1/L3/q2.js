@@ -3,7 +3,7 @@ const order = {
     customer:{name: "John Doe", phone: "123-456-7890"},
     items: [
         {itemID: 1, name: "Laptop", quantity: 1, price: 1000} 
-    ], totoalAmount: 1000,
+    ], totalAmount: 1000,
 };
 // Q1: Destructure orderId, customer'name, and the first item - in one statement
 const { orderID, customer:{name},items:[firstItem]} = order;
@@ -15,4 +15,3 @@ console.log(discounted); // Output: { orderID: 12345, customer: { name: 'John Do
 // Q3: Split order into orderID, and everything else
     const {orderID:id, ...rest} = order;
     console.log(id);
-    
